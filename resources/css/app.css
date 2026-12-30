@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+/* Tailwind CSS sources */
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+/* Local Vazirmatn fonts */
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/fonts/Vazirmatn-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/fonts/Vazirmatn-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/fonts/Vazirmatn-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/fonts/Vazirmatn-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Tailwind font configuration */
+@theme {
+    --font-sans: "Vazirmatn", Tahoma, ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Global styles */
+:root {
+    font-synthesis: none;
+}
+
+html[dir="rtl"] {
+    direction: rtl;
+}
+
+html[dir="ltr"] {
+    direction: ltr;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-synthesis: none;
+}
+
+/* Persian font */
+html[lang="fa"] body {
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+/* English font */
+html[lang="en"] body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Alpine.js */
+[x-cloak] {
+    display: none !important;
+}
+
+/* Sidebar navigation */
+.nav-link,
+.nav-active {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    border-radius: 0.8rem;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition:
+        background 0.15s,
+        color 0.15s;
+}
+
+.nav-link {
+    color: #64748b;
+}
+
+.nav-link:hover {
+    background: #f8fafc;
+    color: #0f766e;
+}
+
+.nav-active {
+    background: #ecfdf5;
+    color: #0f766e;
+}
+
+/* Appointment statuses */
+.status-done,
+.status-wait,
+.status-live,
+.status-confirmed {
+    display: inline-flex;
+    border-radius: 999px;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-done {
+    background: #ecfdf5;
+    color: #047857;
+}
+
+.status-wait {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.status-live {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.status-confirmed {
+    background: #f1f5f9;
+    color: #475569;
+}
